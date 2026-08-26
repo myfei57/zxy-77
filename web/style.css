@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Microsoft YaHei", sans-serif; background: #f3f5f8; color: #222; }
+header { background: #1d3557; color: #fff; padding: 14px 22px; display: flex; align-items: center; gap: 24px; }
+header h1 { font-size: 20px; }
+nav button { background: transparent; color: #cfe0f3; border: 1px solid transparent; padding: 8px 14px; cursor: pointer; border-radius: 6px; }
+nav button.active { background: #457b9d; color: #fff; }
+main { padding: 22px; max-width: 1100px; margin: 0 auto; }
+section h2 { margin-bottom: 12px; }
+.hidden { display: none; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); }
+.card .label { color: #6b7a90; font-size: 13px; }
+.card .value { font-size: 22px; margin-top: 6px; }
+.card.danger .value { color: #c62828; }
+pre { background: #fff; border-radius: 10px; padding: 14px; white-space: pre-wrap; box-shadow: 0 1px 4px rgba(0,0,0,0.12); }
+button { background: #457b9d; color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; margin-top: 12px; cursor: pointer; }
